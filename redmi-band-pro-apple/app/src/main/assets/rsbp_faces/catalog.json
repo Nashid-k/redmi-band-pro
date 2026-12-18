@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "model": "midr.bracelet.k67",
+  "device": "Redmi Smart Band Pro",
+  "catalogSource": "Official Mi Fitness catalog data captured from the band owner’s synchronized phone logs; icons and package are from the official Xiaomi CDN URLs in those logs.",
+  "faces": [
+    {
+      "id": "67030001",
+      "name": "Large LCD",
+      "category": "Business",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030001.png"
+    },
+    {
+      "id": "67030002",
+      "name": "Nostalgic",
+      "category": "Multifunction",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030002.png",
+      "package": {
+        "asset": "rsbp_faces/67030002_nostalgic.bin",
+        "size": 635227,
+        "md5": "3a2cee4070bf18e38829f4d8459e7d95"
+      }
+    },
+    {
+      "id": "67030010",
+      "name": "Number B",
+      "category": "Business",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030010.png"
+    },
+    {
+      "id": "67030011",
+      "name": "Number K",
+      "category": "Business",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030011.png"
+    },
+    {
+      "id": "67030020",
+      "name": "Martian Rock",
+      "category": "Minimal",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030020.png"
+    },
+    {
+      "id": "67030023",
+      "name": "Snow Peak",
+      "category": "Minimal",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030023.png"
+    },
+    {
+      "id": "67030025",
+      "name": "Lake",
+      "category": "Business",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030025.png"
+    },
+    {
+      "id": "67030036",
+      "name": "Boy",
+      "category": "Minimal",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030036.png"
+    },
+    {
+      "id": "67030041",
+      "name": "Wave Point-B",
+      "category": "Minimal",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030041.png"
+    },
+    {
+      "id": "67030045",
+      "name": "Multifunction",
+      "category": "Official picks",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030045.png"
+    },
+    {
+      "id": "67030048",
+      "name": "Surround-O",
+      "category": "Official picks",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030048.png"
+    },
+    {
+      "id": "67030049",
+      "name": "Track",
+      "category": "Official picks",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030049.png"
+    },
+    {
+      "id": "67030051",
+      "name": "Complex 2",
+      "category": "Official picks",
+      "builtIn": false,
+      "icon": "rsbp_faces/icons/67030051.png"
+    },
+    {
+      "id": "67000001",
+      "name": "Health ring",
+      "category": "Built-in",
+      "builtIn": true,
+      "icon": "rsbp_faces/icons/67000001.png"
+    }
+  ]
+}

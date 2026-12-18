@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Strap -->
+    <path android:fillColor="#1E6F6A" android:pathData="M47,24a4,4 0 0 1 4,-4h6a4,4 0 0 1 4,4v10h-14z" />
+    <path android:fillColor="#1E6F6A" android:pathData="M47,74h14v10a4,4 0 0 1 -4,4h-6a4,4 0 0 1 -4,-4z" />
+    <!-- Band case -->
+    <path android:fillColor="#D9F3F0" android:pathData="M42,30h24a8,8 0 0 1 8,8v32a8,8 0 0 1 -8,8h-24a8,8 0 0 1 -8,-8v-32a8,8 0 0 1 8,-8z" />
+    <path android:fillColor="#10243B" android:pathData="M45,36h18a5,5 0 0 1 5,5v22a5,5 0 0 1 -5,5h-18a5,5 0 0 1 -5,-5v-22a5,5 0 0 1 5,-5z" />
+    <!-- Heart-rate pulse -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M43,55 L49,55 L52,49 L57,61 L61,53 L66,53"
+        android:strokeColor="#41DCC3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.6" />
+    <path android:fillColor="#FF718B" android:pathData="M64,39.5a2.5,2.5 0 1 0 0,5a2.5,2.5 0 1 0 0,-5" />
+    <path android:fillColor="#41DCC3" android:pathData="M49,64h10v1.4h-10z" />
+</vector>
